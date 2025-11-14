@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Aye Thu</h1>
-<h3 align="center">🌸 Aspiring Full-Stack Developer 🌸</h3>
+<h1 align="center" style="color:#d4a762;">Hi 👋, I'm Aye Thu</h1>
+<h3 align="center"style="color:#b9864a;">🌸 Aspiring Full-Stack Developer 🌸</h3>
 
-<p align="center">
+<p align="center"style="color:#c49a6c;">
   Passionate about writing clean code, learning modern technologies, and building practical applications.
 </p>
 
